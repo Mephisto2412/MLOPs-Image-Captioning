@@ -1,0 +1,14 @@
+version: "3.8"
+services:
+  web:
+    build: ..
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./models:/app/models
+  mlflow:
+    image: mlflow:latest  # adjust if needed
+    ports:
+      - "5001:5000"
+    volumes:
+      - ./mlruns:/mlflow/mlruns

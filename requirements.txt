@@ -1,0 +1,10 @@
+torch>=1.13
+transformers>=4.30
+datasets
+tqdm
+pillow
+mlflow
+flask
+gunicorn
+pytest
+opencv-python
